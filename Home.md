@@ -4,6 +4,6 @@
 
 https://etp.eu.fireeye.com 
  
-## Trellix Mvision EDR portal 
+## Trellix MVision EDR portal 
 
 https://auth.ui.trellix.com/
